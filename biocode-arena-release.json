@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "d619912f47f30f2ec92302837042e8d67124cdbc732688fa0fae68e005825d26",
+  "bench": "assembly",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.170.0",
+    "context": "none",
+    "development_id": "20261128T125517173747_assembly_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "126ec53d9c9d0820210110992e331e2a1074bdee6524c52be1d32fd6b80d5a9d",
+    "mode": "agent",
+    "model": "gpt-6-astra",
+    "prompt_sha256": "56835c18b4db744226609cb2f50412f12da320dbe479fdfacb5f0ff2fea12547",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "RillWeave"
+}
